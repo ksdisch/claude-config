@@ -985,6 +985,7 @@ session *in that repo*.
 - **Reach for it when:**
   - "Tailor my résumé for <link>", "make my résumé for Acme", "cover letter for Acme".
   - "Add my new job", "<project> shipped", "update my LinkedIn text".
+  - "What's behind on LinkedIn?", "refresh my stored résumé".
   - An employer asks for references, or Kyle says he sent an application.
 - **Pairs well with:** [`audit`](#audit-life-nodes) (after an `applied` or `taken-down`
   entry), [`rebuild-artifact`](#rebuild-artifact-life-nodes) (a failed push to
